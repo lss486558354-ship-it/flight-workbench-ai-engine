@@ -1,0 +1,283 @@
+{
+  "schema": 1,
+  "name": "飞行编程台 AI 识别引擎",
+  "version": "2026.12.26",
+  "release": "ai-engine-v1",
+  "totalBytes": 1677582431,
+  "installedBytes": 2891628029,
+  "groups": [
+    {
+      "name": "config",
+      "rawBytes": 24045,
+      "volumes": [
+        {
+          "file": "config.7z.001",
+          "size": 3278,
+          "sha256": "d65202f1a8381e771ce81ac8e5e233966e64d4a633a6fbc8e021ba278ed713b2",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/config.7z.001",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/945944778"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "models-detect",
+      "rawBytes": 145290026,
+      "volumes": [
+        {
+          "file": "models-detect.7z.001",
+          "size": 83886080,
+          "sha256": "6b75a3e2370a4cbc454a98c45bcbe7f57acae605f16b1a1da0d28a4d1f8316a2",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/models-detect.7z.001",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/945946231"
+          ]
+        },
+        {
+          "file": "models-detect.7z.002",
+          "size": 46958969,
+          "sha256": "f2f66434cfbc467688361bc012459c4c467ac6d2ad59b4582d16fa32041664f9",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/models-detect.7z.002",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/945946234"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "rapidocr",
+      "rawBytes": 30614023,
+      "volumes": [
+        {
+          "file": "rapidocr.7z.001",
+          "size": 15930736,
+          "sha256": "1f7111d19f847e8f4ae4fa243ba98c68f760d9e944c0d367a0079fac06a41bca",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/rapidocr.7z.001",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/945946641"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "paddleocr",
+      "rawBytes": 761176527,
+      "volumes": [
+        {
+          "file": "paddleocr.7z.001",
+          "size": 83886080,
+          "sha256": "70aaeca103e75475295ad07c330f98a2f1fde050081d798cea96df0f185aaf28",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/paddleocr.7z.001",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/945954989"
+          ]
+        },
+        {
+          "file": "paddleocr.7z.002",
+          "size": 83886080,
+          "sha256": "5115f3a1049f754e3d32a1cfee6df01d87d007b2b4b63e3f6a48e14d995355e8",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/paddleocr.7z.002",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/945954272"
+          ]
+        },
+        {
+          "file": "paddleocr.7z.003",
+          "size": 83886080,
+          "sha256": "2ae66e69d5fc8246c0b77723bb7cc5d5051c124c6103ae18ba4b496922b1afa8",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/paddleocr.7z.003",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/945954218"
+          ]
+        },
+        {
+          "file": "paddleocr.7z.004",
+          "size": 83886080,
+          "sha256": "577d6d10441032d69d6c8141b7d7423b1075bf4306197f2c84380efdad9dbd27",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/paddleocr.7z.004",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/945954351"
+          ]
+        },
+        {
+          "file": "paddleocr.7z.005",
+          "size": 31367177,
+          "sha256": "f850cbde8f0cfc12655dae7a44dd63ca4cd8e6f1cdc31b90c83e83492d0328f7",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/paddleocr.7z.005",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/945954247"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "detect-server",
+      "rawBytes": 910019370,
+      "volumes": [
+        {
+          "file": "detect-server.7z.001",
+          "size": 83886080,
+          "sha256": "ec3db517b85469cd4d682abb145050fe62233509a741fb0cc0a3d71abf78fb75",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/detect-server.7z.001",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/945962211"
+          ]
+        },
+        {
+          "file": "detect-server.7z.002",
+          "size": 83886080,
+          "sha256": "9562077e43c997cf136d4abc73ff9d79b0678241eb4ea5cb09a82a9e1a48e909",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/detect-server.7z.002",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/945962185"
+          ]
+        },
+        {
+          "file": "detect-server.7z.003",
+          "size": 39695049,
+          "sha256": "8f7bf1f8d09caff91d224ee4c3a4b8444e4e5e92659a0e44253f3ea35b5b88d3",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/detect-server.7z.003",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/945962209"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "model-color-only",
+      "rawBytes": 330333058,
+      "volumes": [
+        {
+          "file": "model-color-only.7z.001",
+          "size": 83886080,
+          "sha256": "e7748d2120958eccc624de6edd783e98d53914e8582dd341eeabcc8b6b7db77f",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/model-color-only.7z.001",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/945992549"
+          ]
+        },
+        {
+          "file": "model-color-only.7z.002",
+          "size": 83886080,
+          "sha256": "0c3103ec3e14b8b16694ead8a77341a2b64ff84801ec5f4f7d40c307a401b7bd",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/model-color-only.7z.002",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/945993768"
+          ]
+        },
+        {
+          "file": "model-color-only.7z.003",
+          "size": 83886080,
+          "sha256": "c7436dcdbabc2b9e8dd23d85c066d7a7b36340a5e113ce27d08b9bc37fd37fde",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/model-color-only.7z.003",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/946008418"
+          ]
+        },
+        {
+          "file": "model-color-only.7z.004",
+          "size": 50985693,
+          "sha256": "9f932d7a82622f28e685e7b93e722eb2fcff41d31d34609586382e6a55e76ac0",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/model-color-only.7z.004",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/946036131"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "model-shape-only",
+      "rawBytes": 330316546,
+      "volumes": [
+        {
+          "file": "model-shape-only.7z.001",
+          "size": 83886080,
+          "sha256": "6949f87ac2b1bf8fd65d45d53103ca5c41641dccd02a8388146dfdfaae8427f1",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/model-shape-only.7z.001",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/946049399"
+          ]
+        },
+        {
+          "file": "model-shape-only.7z.002",
+          "size": 83886080,
+          "sha256": "023a39585973b99624b587706a4824ca9ce22285156cdf16aad079f0085f01fa",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/model-shape-only.7z.002",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/946049657"
+          ]
+        },
+        {
+          "file": "model-shape-only.7z.003",
+          "size": 83886080,
+          "sha256": "97931de9ecd64fca2a538dbc8d5c2568766caf2b55f9f29ff0bfcf2ec54a50c5",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/model-shape-only.7z.003",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/946050114"
+          ]
+        },
+        {
+          "file": "model-shape-only.7z.004",
+          "size": 50879790,
+          "sha256": "12f9d24d709ebba919267981069d84e23e2d837a09937023d8d51d533722b8bc",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/model-shape-only.7z.004",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/946052046"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "model-shape-color",
+      "rawBytes": 383854434,
+      "volumes": [
+        {
+          "file": "model-shape-color.7z.001",
+          "size": 83886080,
+          "sha256": "30642a47f97b1273afdb440b98cc52f8a902f56bccea43a599ff3c598d43ec53",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/model-shape-color.7z.001",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/946056975"
+          ]
+        },
+        {
+          "file": "model-shape-color.7z.002",
+          "size": 83886080,
+          "sha256": "4a2befd038939ebe708f0f668da75a16b1ce8a1a3bddbc41da82f63ce1397700",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/model-shape-color.7z.002",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/946061698"
+          ]
+        },
+        {
+          "file": "model-shape-color.7z.003",
+          "size": 83886080,
+          "sha256": "a8495c6180befacb58dc03c6c00a1e2ed5e8f3eeb3d4288ffd48a01fb88ca628",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/model-shape-color.7z.003",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/946092530"
+          ]
+        },
+        {
+          "file": "model-shape-color.7z.004",
+          "size": 83886080,
+          "sha256": "eb958b7b4c15f2bf8f39c09b1d82844f7fe0694ca266d6135563c4e9c4fc6426",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/model-shape-color.7z.004",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/946093914"
+          ]
+        },
+        {
+          "file": "model-shape-color.7z.005",
+          "size": 15698379,
+          "sha256": "758d27b03e0eb9f0fa4725e644c1eaf4d3d696c8d9dda7174e601cb3b55a87c1",
+          "urls": [
+            "https://github.com/lss486558354-ship-it/flight-workbench-ai-engine/releases/download/ai-engine-v1/model-shape-color.7z.005",
+            "https://api.github.com/repos/lss486558354-ship-it/flight-workbench-ai-engine/releases/assets/946108401"
+          ]
+        }
+      ]
+    }
+  ]
+}
